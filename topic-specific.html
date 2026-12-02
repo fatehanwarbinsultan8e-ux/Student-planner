@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activities &amp; Exams | Student Academic Planner</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Student Academic Planner</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Materials</a></li>
+        <li><a href="details.html">Grading Guide</a></li>
+        <li><a href="interactive.html">Planner &amp; Calculator</a></li>
+        <li><a href="topic-specific.html" aria-current="page">Activities &amp; Exams</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero hero-activities">
+      <div class="container page-banner">
+        <h1>Activities &amp; exam prep</h1>
+        <p class="lead">Keep assignments, lab submissions, quizzes, midterms and project milestones in one list, ordered by due date.</p>
+      </div>
+    </section>
+
+    <div class="container section">
+
+      <div class="card progress-card">
+        <h2>Progress</h2>
+        <div class="progress-bar" id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Completed activities">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="small muted" id="progress-text" style="margin:0"></p>
+      </div>
+
+      <h2>Add an activity</h2>
+      <form id="task-form" novalidate>
+        <div class="form-grid">
+          <div><label for="t-title">Title</label><input id="t-title" placeholder="Midterm revision: chapters 1 to 5"></div>
+          <div><label for="t-course">Course</label><input id="t-course" placeholder="Calculus II"></div>
+          <div><label for="t-type">Type</label><select id="t-type"><option>Assignment</option><option>Lab submission</option><option>Quiz</option><option>Midterm</option><option>Project milestone</option></select></div>
+          <div><label for="t-date">Due date</label><input id="t-date" type="date"></div>
+          <div><label for="t-priority">Priority</label><select id="t-priority"><option>High</option><option selected>Medium</option><option>Low</option></select></div>
+          <div><button class="btn" type="submit">Add activity</button></div>
+        </div>
+        <p class="field-error" id="task-error" role="alert"></p>
+      </form>
+
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;margin:1.5rem 0 1rem;flex-wrap:wrap">
+        <h2 style="margin:0">Your activities</h2>
+        <div style="min-width:180px"><label for="task-filter">Show</label><select id="task-filter"><option value="all">All</option><option value="pending">Pending</option><option value="completed">Completed</option></select></div>
+      </div>
+      <div id="task-list"></div>
+
+      <h2 style="margin-top:2.5rem">Exam checklist</h2>
+      <div class="grid-2">
+        <div class="card"><h3>One week before</h3><ul class="tips"><li>Collect the syllabus topics and past papers</li><li>Mark weak topics and schedule study blocks for them</li><li>Confirm exam time, room and allowed materials</li></ul></div>
+        <div class="card"><h3>Day before</h3><ul class="tips"><li>Review formula sheets and summaries only</li><li>Pack ID, pens, calculator and spare batteries</li><li>Sleep at a normal time</li></ul></div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Student Academic Planner is a front-end project. Anything you enter stays in your own browser.</div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Student Academic Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Student Academic Planner</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Materials</a></li>
+        <li><a href="details.html">Grading Guide</a></li>
+        <li><a href="interactive.html">Planner &amp; Calculator</a></li>
+        <li><a href="topic-specific.html">Activities &amp; Exams</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero hero-contact">
+      <div class="container page-banner">
+        <h1>Contact &amp; academic feedback</h1>
+        <p class="lead">Report a bug, suggest a feature, or share a study tip that worked for you.</p>
+      </div>
+    </section>
+
+    <div class="container section">
+      <div class="message notice"><strong>Please note:</strong> this is a front-end website with no backend server or database. Your form is checked in your browser, then discarded. Nothing is sent or stored anywhere else.</div>
+      <div class="grid-2" style="align-items:start">
+        <form class="card" id="contact-form" novalidate>
+          <div style="margin-bottom:1rem"><label for="c-name">Name</label><input id="c-name" autocomplete="name"><p class="field-error" id="c-name-error"></p></div>
+          <div style="margin-bottom:1rem"><label for="c-email">Student email</label><input id="c-email" type="email" autocomplete="email"><p class="field-error" id="c-email-error"></p></div>
+          <div style="margin-bottom:1rem"><label for="c-category">Category</label>
+            <select id="c-category"><option value="">Choose a category</option><option>Bug Report</option><option>Feature Suggestion</option><option>Study Tip</option></select>
+            <p class="field-error" id="c-category-error"></p></div>
+          <div style="margin-bottom:1rem"><label for="c-message">Message</label><textarea id="c-message"></textarea><p class="field-error" id="c-message-error"></p></div>
+          <button class="btn" type="submit">Check my message</button>
+          <div id="form-status" role="status"></div>
+        </form>
+        <div class="card">
+          <h2>What helps most</h2>
+          <ul class="tips">
+            <li>For bugs, say which page you were on and what you clicked.</li>
+            <li>For feature ideas, describe the problem you are trying to solve.</li>
+            <li>For study tips, tell us the subject and how long you tried it.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Student Academic Planner is a front-end project. Anything you enter stays in your own browser.</div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

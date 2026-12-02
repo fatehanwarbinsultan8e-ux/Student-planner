@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grading Guide | Student Academic Planner</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Student Academic Planner</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Materials</a></li>
+        <li><a href="details.html" aria-current="page">Grading Guide</a></li>
+        <li><a href="interactive.html">Planner &amp; Calculator</a></li>
+        <li><a href="topic-specific.html">Activities &amp; Exams</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero hero-details">
+      <div class="container page-banner">
+        <h1>Grading guide</h1>
+        <p class="lead">How a course grade is built from its parts, and how those grades combine into a semester GPA.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      
+
+      <section class="section" aria-labelledby="scheme-heading">
+        <h2 id="scheme-heading">Explore a course's grading scheme</h2>
+        <p>Select a course to see how much each assessment counts and a few tips for it.</p>
+        <div class="scheme-buttons" id="scheme-buttons"></div>
+        <div class="card" id="scheme-detail" aria-live="polite"></div>
+      </section>
+
+      <section class="section">
+        <h2>How a weighted course grade works</h2>
+        <p>Each assessment has a score and a weight. Multiply each score by its weight, add the results, then divide by the total weight.</p>
+        <div class="formula">Course % = (score1 x weight1 + score2 x weight2 + ...) / total weight</div>
+        <p>Example: quizzes 80% at weight 15, midterm 70% at weight 30 and final 90% at weight 40 give (1200 + 2100 + 3600) / 85, which is 81.18%, a B+.</p>
+      </section>
+
+      <section class="section">
+        <h2>How semester GPA works</h2>
+        <p>Each course's letter grade maps to grade points. Multiply the points by the course's credit hours, add them up, and divide by the total credit hours. A 4-credit course affects your GPA more than a 2-credit one.</p>
+        <div class="formula">GPA = (points1 x credits1 + points2 x credits2 + ...) / total credits</div>
+        <div class="table-wrap">
+          <table>
+            <caption class="small muted" style="text-align:left;padding:.5rem .7rem">Grade scale used by the calculator on this site. Your university's scale may differ.</caption>
+            <thead><tr><th>Percentage</th><th>Letter</th><th>Grade points</th></tr></thead>
+            <tbody><tr><td>90 to 100</td><td>A</td><td>4.0</td></tr><tr><td>85 to 89</td><td>A-</td><td>3.7</td></tr><tr><td>80 to 84</td><td>B+</td><td>3.3</td></tr><tr><td>75 to 79</td><td>B</td><td>3.0</td></tr><tr><td>70 to 74</td><td>B-</td><td>2.7</td></tr><tr><td>65 to 69</td><td>C+</td><td>2.3</td></tr><tr><td>60 to 64</td><td>C</td><td>2.0</td></tr><tr><td>55 to 59</td><td>C-</td><td>1.7</td></tr><tr><td>50 to 54</td><td>D</td><td>1.0</td></tr><tr><td>Below 50</td><td>F</td><td>0.0</td></tr></tbody>
+          </table>
+        </div>
+        <p style="margin-top:1rem">Ready to try it with your own marks? <a href="interactive.html">Open the calculator</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Student Academic Planner is a front-end project. Anything you enter stays in your own browser.</div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

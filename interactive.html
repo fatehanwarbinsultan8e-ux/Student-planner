@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planner &amp; Calculator | Student Academic Planner</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Student Academic Planner</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Materials</a></li>
+        <li><a href="details.html">Grading Guide</a></li>
+        <li><a href="interactive.html" aria-current="page">Planner &amp; Calculator</a></li>
+        <li><a href="topic-specific.html">Activities &amp; Exams</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero hero-planner">
+      <div class="container page-banner">
+        <h1>Planner &amp; calculator</h1>
+        <p class="lead">Calculate your grades, then plan the study time to improve them.</p>
+      </div>
+    </section>
+
+    <div class="container section">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn" data-tab="calculator" type="button">Grade calculator</button>
+        <button class="tab-btn" data-tab="schedule" type="button">Weekly study schedule</button>
+      </div>
+
+      <div class="tab-panel" id="calculator">
+        <h2>Course grade</h2>
+        <p>Add each assessment with the percentage you scored and how much it counts toward the course.</p>
+        <div style="max-width:320px;margin-bottom:1rem"><label for="course-title">Course name (optional)</label><input id="course-title" placeholder="For example: Calculus II"></div>
+        <form id="assessment-form" novalidate>
+          <div class="form-grid">
+            <div><label for="a-name">Assessment</label><input id="a-name" placeholder="Midterm"></div>
+            <div><label for="a-score">Score (%)</label><input id="a-score" type="number" step="0.1" min="0" max="100" placeholder="72"></div>
+            <div><label for="a-weight">Weight (%)</label><input id="a-weight" type="number" step="0.1" min="0" max="100" placeholder="30"></div>
+            <div><button class="btn" type="submit">Add assessment</button></div>
+          </div>
+          <p class="field-error" id="assessment-error" role="alert"></p>
+        </form>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Assessment</th><th>Score</th><th>Weight</th><th></th></tr></thead>
+          <tbody id="assessment-body"></tbody>
+        </table></div>
+        <div class="result-box" id="course-result" aria-live="polite"></div>
+
+        <h2 style="margin-top:2.5rem">Semester GPA</h2>
+        <p>Add each course's final percentage and credit hours. You can also send a result from the calculator above.</p>
+        <form id="gpa-form" novalidate>
+          <div class="form-grid">
+            <div><label for="gpa-name">Course</label><input id="gpa-name" placeholder="Microeconomics"></div>
+            <div><label for="gpa-percent">Final (%)</label><input id="gpa-percent" type="number" step="0.01" min="0" max="100" placeholder="84"></div>
+            <div><label for="gpa-credits">Credit hours</label><input id="gpa-credits" type="number" step="0.5" min="0.5" max="10" placeholder="3"></div>
+            <div><button class="btn" type="submit">Add course</button></div>
+          </div>
+          <p class="field-error" id="gpa-error" role="alert"></p>
+        </form>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Course</th><th>Final</th><th>Grade</th><th>Credits</th><th></th></tr></thead>
+          <tbody id="gpa-body"></tbody>
+        </table></div>
+        <div class="result-box" id="gpa-result" aria-live="polite"></div>
+      </div>
+
+      <div class="tab-panel" id="schedule">
+        <h2>Weekly study schedule</h2>
+        <p>Add a study block, and press Done when you have finished it. Each time slot holds one block per day.</p>
+        <form id="schedule-form" novalidate>
+          <div class="form-grid">
+            <div><label for="s-subject">Subject</label><input id="s-subject" placeholder="Organic Chemistry"></div>
+            <div><label for="s-day">Day</label><select id="s-day"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></div>
+            <div><label for="s-slot">Time slot</label><select id="s-slot"><option value="08:00-10:00">08:00 to 10:00</option><option value="10:00-12:00">10:00 to 12:00</option><option value="13:00-15:00">13:00 to 15:00</option><option value="15:00-17:00">15:00 to 17:00</option><option value="18:00-20:00">18:00 to 20:00</option><option value="20:00-22:00">20:00 to 22:00</option></select></div>
+            <div><label for="s-focus">Task focus</label><input id="s-focus" placeholder="Redo mechanism problems"></div>
+            <div><button class="btn" type="submit">Add block</button></div>
+          </div>
+          <p class="field-error" id="schedule-error" role="alert"></p>
+        </form>
+        <div class="timetable" id="timetable"></div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Student Academic Planner is a front-end project. Anything you enter stays in your own browser.</div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

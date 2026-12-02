@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Materials | Student Academic Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Student Academic Planner</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html" aria-current="page">Materials</a></li>
+        <li><a href="details.html">Grading Guide</a></li>
+        <li><a href="interactive.html">Planner &amp; Calculator</a></li>
+        <li><a href="topic-specific.html">Activities &amp; Exams</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero hero-materials">
+      <div class="container page-banner">
+        <h1>Study materials library</h1>
+        <p class="lead">Notes, practice sets and reference guides for the current semester. Search by keyword, or narrow the list by subject and type.</p>
+      </div>
+    </section>
+
+    <div class="container section">
+      <div class="toolbar">
+        <div><label for="search">Search by keyword</label><input type="search" id="search" placeholder="For example: integration, Big-O, APA"></div>
+        <div><label for="filter-subject">Subject</label><select id="filter-subject"><option value="all">All subjects</option></select></div>
+        <div><label for="filter-type">Type</label><select id="filter-type"><option value="all">All types</option></select></div>
+      </div>
+      <p class="small muted" id="result-count" aria-live="polite"></p>
+      <div class="grid-3" id="materials-grid"></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Student Academic Planner is a front-end project. Anything you enter stays in your own browser.</div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

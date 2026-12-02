@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Student Academic Planner</title>
+
+  <<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  ...
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Student Academic Planner</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="explore.html">Materials</a></li>
+        <li><a href="details.html">Grading Guide</a></li>
+        <li><a href="interactive.html">Planner &amp; Calculator</a></li>
+        <li><a href="topic-specific.html">Activities &amp; Exams</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+
+    <section class="page-hero hero-home">
+      <div class="container hero">
+        <div>
+          <h1>See where your grades stand and what to study next</h1>
+          <p class="lead">Work out your course percentage and semester GPA, block out study time for the week, and keep every deadline and study resource in one place.</p>
+          <div class="hero-actions">
+            <a class="btn" href="interactive.html">Open the grade calculator</a>
+            <a class="btn btn-outline" href="topic-specific.html">View upcoming deadlines</a>
+          </div>
+        </div>
+        <aside class="card" aria-label="Next deadlines">
+          <h2>Due soon</h2>
+          <ul class="due-list" id="next-due"></ul>
+          <a href="topic-specific.html">See all activities</a>
+        </aside>
+      </div>
+    </section>
+    <div class="container">
+      <section class="section" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Your planning summary</h2>
+        <div class="grid-3">
+          <div class="card stat"><div class="number" id="stat-pending">0</div><div>Activities still pending</div></div>
+          <div class="card stat navy"><div class="number" id="stat-blocks">0</div><div>Study blocks scheduled this week</div></div>
+          <div class="card stat"><div class="number" id="stat-materials">0</div><div>Study materials in the library</div></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="tools-heading">
+        <h2 id="tools-heading">Three tools for the semester</h2>
+        <div class="grid-3">
+          <a class="card" href="interactive.html">
+            <h3>Grade Calculator</h3>
+            <p>Enter quiz, assignment, midterm and final marks with their weights. Get a course percentage, letter grade and semester GPA.</p>
+          </a>
+          <a class="card" href="interactive.html#schedule">
+            <h3>Study Scheduler</h3>
+            <p>Place study blocks into a weekly timetable by day and time, then clear them as you finish.</p>
+          </a>
+          <a class="card" href="explore.html">
+            <h3>Study Material Organizer</h3>
+            <p>Search lecture notes, practice sets and reference guides, and filter them by subject or type.</p>
+          </a>
+        </div>
+        <p style="margin-top:1.2rem">Not sure how your courses are weighted? Read the <a href="details.html">grading guide</a> first.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Student Academic Planner is a front-end project. Anything you enter stays in your own browser.</div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
